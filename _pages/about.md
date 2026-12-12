@@ -46,7 +46,7 @@ I completed my B.Eng. at Shanghai Jiao Tong University (SJTU) in June 2024. Prof
 ### 2025
 
 * **[SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond]({{ '/publication/2025-synlogic-synthesizing-verifiable-reasoning-data' | relative_url }})**  
-  Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. *Arxiv*, 2025. First author. GitHub code repository: SynLogic.
+  Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. *Arxiv*, 2025. First author. GitHub code repository available.
 
 * **[On the Perception Bottleneck of VLMs for Chart Understanding]({{ '/publication/2025-on-the-perception-bottleneck-of-vlms-for-chart-understanding' | relative_url }})**  
   Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. *Arxiv*, 2025. First author. GitHub code repository: Vision4Chart.
