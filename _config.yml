@@ -1,7 +1,6 @@
 locale: "en-US"
 site_theme: "default"
 title: "Junteng Liu"
-title_separator: "-"
 name: "Junteng Liu"
 description: "Junteng Liu's personal homepage"
 url: "https://foundeaglehypnotize.github.io"
@@ -20,23 +19,13 @@ author:
   github: "Vicent0205"
   twitter: "junteng88716710"
 
-publication_category:
-  books:
-    title: "Books"
-  manuscripts:
-    title: "Journal Articles"
-  conferences:
-    title: "Conference Papers"
-
 twitter:
   username: "junteng88716710"
-og_image: "og-image.png"
-breadcrumbs: false
-words_per_minute: 160
-future: true
-read_more: "disabled"
-talkmap_link: false
-timezone: "Etc/UTC"
+
+include:
+  - .htaccess
+  - _pages
+  - files
 
 markdown: kramdown
 highlighter: rouge
@@ -120,6 +109,11 @@ sass:
   style: compressed
 
 permalink: /:categories/:title/
+timezone: "Etc/UTC"
+future: true
+breadcrumbs: false
+read_more: "disabled"
+talkmap_link: false
 
 plugins:
   - jekyll-feed
@@ -143,9 +137,3 @@ category_archive:
 tag_archive:
   type: liquid
   path: /tags/
-
-compress_html:
-  clippings: all
-  comments: ["<!-- ", " -->"]
-  ignore:
-    envs: development
